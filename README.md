@@ -11,6 +11,7 @@ Estudo exploratório em SQL sobre um banco de dados de um serviço voltado a lei
 **Conexão ao banco de dados**
 - Importar as bibliotecas necessárias
 - Realizar a conexão via **SQLAlchemy** (`create_engine`)
+  
 **Visualização e concultas SQL**
 - Vizualizar dados com **pandas** (`pd.read_sql()`)
 - Responder perguntas específicas usando consultas SQL
