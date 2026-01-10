@@ -1,19 +1,19 @@
 # SQL — Projeto: Análise de um Banco de Dados de Leitura
 
-**Descrição**  
-Estudo exploratório em SQL sobre um banco de dados de um serviço voltado a leitores. O objetivo é extrair insights sobre comportamento de usuários, popularidade de livros, autores e editoras, e padrões de classificação — com foco em apoiar decisões de produto.
+## Descrição do Projeto
+
+Estudo exploratório em SQL sobre um banco de dados de um serviço voltado a leitores, com o intuito de obter insights úteis para o desenvolvimento de um novo produto. As análises visam entender o comportamento dos usuários, a popularidade de livros, autores e editoras, além de padrões de classificação.
 
 ---
 
-## Objetivo
-- Investigar o catálogo e o comportamento de avaliações para orientar desenvolvimento de um novo produto.  
-- Responder perguntas específicas usando consultas SQL (quantidade de lançamentos recentes, popularidade de títulos, distribuição de avaliações, desempenho por editoras/autores etc.).
+## Metodologia
 
----
-
-## Como foi realizado
-- Conexão ao banco via **SQLAlchemy** (`create_engine`) e execução de consultas com **pandas** (`pd.read_sql_query`).
-- Todas as consultas e análises estão no Jupyter Notebook `SQL Book Project.ipynb`.
+**Conexão ao banco de dados**
+- Importar as bibliotecas necessárias
+- Realizar a conexão via **SQLAlchemy** (`create_engine`)
+**Visualização e concultas SQL**
+- Vizualizar dados com **pandas** (`pd.read_sql()`)
+- Responder perguntas específicas usando consultas SQL
 
 ---
 
