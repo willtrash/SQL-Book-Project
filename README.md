@@ -55,7 +55,7 @@ Estudo exploratório em SQL sobre um banco de dados de um serviço voltado a lei
 ---
 
 ## Tecnologias e bibliotecas
-- Linguagens: **SQL**,**Python**  
+- Linguagens: **SQL**, **Python**  
 - Bibliotecas: **pandas**, **SQLAlchemy**
 
 ---
