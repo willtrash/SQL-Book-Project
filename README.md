@@ -6,7 +6,7 @@ Estudo exploratório em SQL sobre um banco de dados de um serviço voltado a lei
 ---
 
 ## Objetivo
-- Investigar o catálogo e o comportamento de avaliações para orientar desenvolvimento de produto.  
+- Investigar o catálogo e o comportamento de avaliações para orientar desenvolvimento de um novo produto.  
 - Responder perguntas específicas usando consultas SQL (quantidade de lançamentos recentes, popularidade de títulos, distribuição de avaliações, desempenho por editoras/autores etc.).
 
 ---
@@ -15,12 +15,38 @@ Estudo exploratório em SQL sobre um banco de dados de um serviço voltado a lei
 - Conexão ao banco via **SQLAlchemy** (`create_engine`) e execução de consultas com **pandas** (`pd.read_sql_query`).
 - Todas as consultas e análises estão no Jupyter Notebook `SQL Book Project.ipynb`.
 
-### Trecho exemplo (conexão + query com pandas)
-```py
-from sqlalchemy import create_engine
-import pandas as pd
+---
 
-engine = create_engine("postgresql://usuario:senha@host:porta/banco")  # exemplo
-query = "SELECT COUNT(*) AS livros_pos_2000 FROM books WHERE publication_date > '2000-01-01';"
-df = pd.read_sql_query(query, engine)
-print(df)
+## Consultas principais realizadas
+
+- Número de livros lançados depois de 01/01/2000
+
+- Número de avaliações e classificação média por livro
+
+- Editora com mais livros > 50 páginas
+
+- Autor com maior média de classificação (apenas livros com ≥ 50 avaliações)
+
+- Média de avaliações entre usuários que avaliaram > 50 livros
+
+---
+
+## Principais conclusões
+
+- 819 livros foram lançados após 01/01/2000.
+
+- Livro com mais avaliações: "Twilight (Twilight #1)" — 160 avaliações, média 3.66 estrelas.
+
+- Editora com mais livros com >50 páginas: Penguin Books — 42 livros.
+
+- Autoras com maior média (com pelo menos 50 avaliações): J.K. Rowling e Mary GrandPré — média 4.28 estrelas.
+
+- Usuários que avaliaram mais de 50 livros fizeram, em média, 24 avaliações cada.
+
+---
+
+## Artefatos no repositório
+
+- SQL Book Project.ipynb — Notebook com o código, consultas SQL e análises detalhadas.
+
+- README.md — este arquivo.
