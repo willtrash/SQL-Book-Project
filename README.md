@@ -1,6 +1,6 @@
 # SQL — Projeto: Análise de um Banco de Dados de Leitura
 
-**Descrição curta**  
+**Descrição**  
 Estudo exploratório em SQL sobre um banco de dados de um serviço voltado a leitores. O objetivo é extrair insights sobre comportamento de usuários, popularidade de livros, autores e editoras, e padrões de classificação — com foco em apoiar decisões de produto.
 
 ---
