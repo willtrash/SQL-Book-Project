@@ -45,8 +45,28 @@ Estudo exploratório em SQL sobre um banco de dados de um serviço voltado a lei
 
 ---
 
-## Artefatos no repositório
+## 📂 Conteúdo do Repositório
 
 - SQL Book Project.ipynb — Notebook com o código, consultas SQL e análises detalhadas.
 
 - README.md — este arquivo.
+
+---
+
+## Tecnologias e bibliotecas
+- Linguagens: **SQL**,**Python**  
+- Bibliotecas: **pandas**, **SQLAlchemy**
+
+---
+
+## Contato
+
+Willian De Souza Pereira — ws13292@gmail.com
+
+LinkedIn: https://linkedin.com/in/willian-de-souza-pereira-b69109202
+
+GitHub: https://github.com/willtrash
+
+## Licença
+
+Este repositório está disponível para estudo e demonstração. Sinta-se à vontade para clonar, adaptar e abrir *issues* com dúvidas ou sugestões.
